@@ -6,3 +6,4 @@ for (const color of colores) {
 console.log(color);
 }
 colores.forEach((color) => console.log(color));
+//prueba
