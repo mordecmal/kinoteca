@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400">
+  <title>Logo cámara de cine</title>
+  <defs>
+    <g id="reel">
+      <circle r="52" fill="#f4e3c1" stroke="#14141a" stroke-width="3"/>
+      <circle r="40" fill="none" stroke="#14141a" stroke-width="2" opacity="0.25"/>
+      <circle cx="0" cy="-28" r="9" fill="#14141a"/>
+      <circle cx="26.6" cy="-8.65" r="9" fill="#14141a"/>
+      <circle cx="16.46" cy="22.65" r="9" fill="#14141a"/>
+      <circle cx="-16.46" cy="22.65" r="9" fill="#14141a"/>
+      <circle cx="-26.6" cy="-8.65" r="9" fill="#14141a"/>
+      <circle r="7" fill="#e0a526"/>
+    </g>
+  </defs>
+
+  <!-- insignia -->
+  <circle cx="200" cy="200" r="190" fill="#14141a"/>
+  <circle cx="200" cy="200" r="178" fill="none" stroke="#e0a526" stroke-width="3"/>
+
+  <!-- trípode -->
+  <g stroke="#f4e3c1" stroke-width="8" stroke-linecap="round">
+    <line x1="165" y1="278" x2="130" y2="338"/>
+    <line x1="205" y1="278" x2="240" y2="338"/>
+    <line x1="185" y1="278" x2="185" y2="344"/>
+  </g>
+  <rect x="150" y="262" width="70" height="14" rx="4" fill="#f4e3c1"/>
+
+  <!-- bobinas -->
+  <use href="#reel" x="148" y="112"/>
+  <use href="#reel" x="252" y="112"/>
+
+  <!-- cuerpo -->
+  <rect x="100" y="160" width="170" height="105" rx="10" fill="#f4e3c1"/>
+  <rect x="100" y="188" width="170" height="7" fill="#e0a526"/>
+  <rect x="116" y="208" width="44" height="34" rx="4" fill="#14141a"/>
+  <line x1="124" y1="218" x2="152" y2="218" stroke="#e0a526" stroke-width="3" stroke-linecap="round"/>
+  <line x1="124" y1="226" x2="144" y2="226" stroke="#f4e3c1" stroke-width="3" stroke-linecap="round" opacity="0.6"/>
+  <line x1="124" y1="234" x2="148" y2="234" stroke="#f4e3c1" stroke-width="3" stroke-linecap="round" opacity="0.6"/>
+  <g stroke="#14141a" stroke-width="4" stroke-linecap="round" opacity="0.3">
+    <line x1="185" y1="215" x2="250" y2="215"/>
+    <line x1="185" y1="225" x2="250" y2="225"/>
+    <line x1="185" y1="235" x2="250" y2="235"/>
+  </g>
+  <circle cx="252" cy="177" r="5" fill="#d94a3d"/>
+
+  <!-- manivela -->
+  <rect x="82" y="205" width="18" height="10" rx="3" fill="#e0a526"/>
+  <circle cx="78" cy="210" r="9" fill="#f4e3c1"/>
+  <circle cx="78" cy="210" r="3" fill="#14141a"/>
+
+  <!-- objetivo -->
+  <polygon points="270,190 336,168 336,268 270,246" fill="#e0a526"/>
+  <ellipse cx="336" cy="218" rx="12" ry="50" fill="#2a2a33" stroke="#f4e3c1" stroke-width="3"/>
+  <ellipse cx="336" cy="218" rx="8" ry="38" fill="#1d2a44"/>
+  <ellipse cx="333" cy="200" rx="2.5" ry="9" fill="#ffffff" opacity="0.6"/>
+</svg>

@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+    <head> 
+        <title>
+            
+        </title>
+        <meta charset="UTF-8">
+        <meta name ="description" content="Una web para estar al tanto de las ultimas noticias del mundo del cine">
+        <meta name ="keywords" content= "cine, peliculas, estrenos, noticias, reviews">
+        <meta name="author" content=“Santiago y Marcos Asociates">
+        <meta name="robots" content=“noindex">
+        <meta name=“googlebot" content="index, follow">
+
+        
+        <link rel='icon' href='img/favicon.svg'>
+
+    </head>
+    
+    
+    <body>
+        <h1>kinoteca</h1>
+
+        <header>
+            <a href="index.html">
+                <img src="img/logo.svg" width="80" height="80">
+            </a>
+            <nav>
+                <table>
+                    <tr>
+                        <td><a href="index.html">Inicio</a></td>
+                        
+                        <td><a href="prox_est.html">Proximos Estrenos</a></td>
+                        <td><a href="categorias.html">Categorias</a></td>
+                        <td><a href="directores.html">Directores</a></td>
+                        <td><a href="reviews.html">Reviews</a></td>
+                        <td><a href="nosotros.html">Nosotros</a></td>
+                    </tr>
+                </table>
+            </nav>
+        </header>
+        <audio controls autoplay loop>
+            <source src="audio/soundtrack.mp3" type="audio/mpeg">
+            Tu navegador no admite audio.
+        </audio>
+    </body>
+</html>

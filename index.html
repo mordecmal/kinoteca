@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Kinoteca</title>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <meta name="description" content="Descubre en Kinoteca próximos estrenos de cine, películas destacadas y perfiles de directores como Yorgos Lanthimos.">
+        <meta name="keywords" content="Kinoteca, cine, próximos estrenos, películas, directores de cine, Yorgos Lanthimos, Coyote vs. Acme">
+        <meta name="author" content="Santiago y Marcos Asociates">
+        <meta name="robots" content="index, follow">
+        <link rel="stylesheet" href="css/styles.css">
+        <link rel='icon' href='img/favicon.svg'>
+    </head>
+    <body class="inicio">
+        <h1>kinoteca</h1>
+        <header class="header">
+            <a href="index.html">
+                <img src="img/logo.svg" width="80" height="80">
+            </a>
+            <nav>
+                <table>
+                    <tr>
+                        <td><a href="index.html">Inicio</a></td>
+                        <td><a href="prox_est.html">Proximos Estrenos</a></td>
+                        <td><a href="directores.html">Directores</a></td>
+                        <td><a href="reviews.html">Reviews</a></td>
+                        <td><a href="nosotros.html">Nosotros</a></td>
+                    </tr>
+                </table>
+            </nav>
+        </header>
+        <main>
+            <section aria-labelledby="estreno-destacado">
+                <h2 id="estreno-destacado">Próximo estreno destacado</h2>
+                <article>
+                    <img src="img/coyote.jpg"
+                        alt="Póster de Coyote vs. Acme"
+                        width="240"
+                        height="360">
+                    <h3>Coyote vs. Acme</h3>
+                    <p><strong>Estreno previsto: 2026</strong> · Comedia, acción y aventura</p>
+                    <p>El Coyote lleva su eterna batalla contra Acme a los tribunales en una aventura llena de humor y nostalgia.</p>
+                    <a href="prox_est.html">Ver información y tráiler</a>
+                </article>
+            </section>
+            <section aria-labelledby="director-semana">
+                <h2 id="director-semana">Director de la semana</h2>
+                <article>
+                    <img src="img/lanthimos.jpg"
+                        alt="Yorgos Lanthimos"
+                        width="240">
+                    <h3>Yorgos Lanthimos</h3>
+                    <p>Director y guionista griego, conocido por su cine surrealista, su humor negro y sus historias que cuestionan las normas sociales. Entre sus películas destacan <em>Canino</em>, <em>Langosta</em> y <em>Pobres criaturas</em>.</p>
+                    <a href="directores.html">Conocer más directores</a>
+                </article>
+            </section>
+            <section aria-labelledby="recomendacion-ciega">
+                <h2 id="recomendacion-ciega">Recomendación a ciegas</h2>
+                <p>Una recomendación del equipo de Kinoteca.</p>
+                <video controls preload="metadata" width="640">
+                    <source src="vid/recomendacion.mp4" type="video/mp4">
+                    Tu navegador no admite la reproducción de video.
+                </video>
+            </section>
+            <section aria-labelledby="quienes-somos">
+                <h2 id="quienes-somos">Quiénes somos y qué hacemos</h2>
+                <p>Kinoteca es un espacio dedicado al mundo del cine. Compartimos información sobre próximos estrenos, películas y directores para ayudarte a descubrir historias y conocer mejor a quienes las crean.</p>
+                <p><a href="nosotros.html">Conoce más sobre Kinoteca</a></p>
+            </section>
+        </main>
+        <footer>
+            <nav aria-label="Otros enlaces">
+                <h2>Otros</h2>
+                <ul>
+                    <li><a href="nosotros.html">Nosotros</a></li>
+                    <li><a href="reviews.html" aria-current="page">Reseñas</a></li>
+                </ul>
+            </nav>
+        </footer>
+        <audio controls autoplay loop>
+            <source src="audio/soundtrack.mp3" type="audio/mpeg">
+            Tu navegador no admite audio.
+        </audio>
+    </body>
+</html>
